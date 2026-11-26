@@ -1,0 +1,5 @@
+Every bug report must contain: a one-line title, steps to reproduce, expected result, actual result, environment (browser, OS, build number), and severity.
+
+Severity levels are S1 (system down or data loss), S2 (major feature broken, no workaround), S3 (feature broken, workaround exists) and S4 (cosmetic).
+
+S1 bugs must be reported to the on-call engineer immediately. S2 bugs must be triaged within 1 working day.

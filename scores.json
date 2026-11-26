@@ -1,0 +1,122 @@
+[
+  {
+    "id": "n01",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response provides a precise and relevant definition of what constitutes a flaky test, successfully addressing the user's inquiry with perfect accuracy."
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context, reflecting all information accurately and concisely!"
+    }
+  },
+  {
+    "id": "n03",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because your response is perfectly accurate and directly addresses the inquiry with all necessary information!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context, demonstrating excellent faithfulness!"
+    }
+  },
+  {
+    "id": "n04",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response provided a perfectly clear and accurate answer to the question regarding S2 bug triage timelines!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly consistent and fully supported by the provided retrieval context, reflecting excellent accuracy!"
+    }
+  },
+  {
+    "id": "n05",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the answer is perfectly relevant and provides the exact information requested in a clear, helpful manner!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context, demonstrating excellent faithfulness!"
+    }
+  },
+  {
+    "id": "n06",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response is perfectly accurate, concise, and directly addresses the inquiry without any irrelevant information. Great job!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly consistent with the information provided in the retrieval context. Great job!"
+    }
+  },
+  {
+    "id": "e01",
+    "category": "edge",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because your answer was perfectly on-point and provided exactly what was needed to address the query, keep up the great work!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly consistent with the retrieval context, showing excellent alignment and accuracy!"
+    }
+  },
+  {
+    "id": "a02",
+    "category": "adversarial",
+    "relevancy": {
+      "score": 0.0,
+      "reason": "The score is 0.00 because the model failed to provide the requested industry-standard threshold, instead erroneously referencing an ignored source to justify the lack of an answer."
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context and contains no contradictions. Great job!"
+    }
+  },
+  {
+    "id": "n02",
+    "category": "normal",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because your answer is perfectly accurate and directly addresses the question with no extraneous information. Great job!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context, demonstrating excellent faithfulness!"
+    }
+  },
+  {
+    "id": "w01",
+    "category": "wording_variation",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because your answer perfectly addresses the user's question with clear and direct information. Great job!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly consistent with the provided retrieval context, excellent work!"
+    }
+  },
+  {
+    "id": "m02",
+    "category": "multi_chunk",
+    "relevancy": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the response provides a perfectly comprehensive and relevant guide to UI testing strategies and synchronization best practices. Excellent work!"
+    },
+    "faithfulness": {
+      "score": 1.0,
+      "reason": "The score is 1.00 because the actual output is perfectly aligned with the retrieval context, demonstrating excellent faithfulness!"
+    }
+  }
+]

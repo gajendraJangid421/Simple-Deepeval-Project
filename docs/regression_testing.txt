@@ -1,0 +1,5 @@
+The full regression suite runs every night at 2 AM. A smoke subset of 40 tests runs on every pull request.
+
+A release cannot go out if the nightly regression pass rate is below 95 percent.
+
+Any bug that escapes to production gets a regression test written within 3 working days of the fix.

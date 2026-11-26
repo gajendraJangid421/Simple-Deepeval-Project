@@ -1,0 +1,5 @@
+Our target split is 70 percent unit tests, 20 percent API tests and 10 percent UI tests.
+
+UI tests are reserved for critical user journeys: login, checkout and account settings. Everything else should be covered at the API or unit level.
+
+UI tests must not use fixed sleeps. They must use explicit waits on elements or network responses.

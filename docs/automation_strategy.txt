@@ -1,0 +1,5 @@
+A manual test case becomes a candidate for automation if it is run more than 3 times per release, is stable, and has clear expected results.
+
+Tests that depend on third-party services must use mocks in the pull request pipeline and may use the real service only in the nightly run.
+
+Every automated test must be independent: it creates its own data and does not rely on the order of other tests.

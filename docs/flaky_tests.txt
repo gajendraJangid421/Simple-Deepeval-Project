@@ -1,0 +1,5 @@
+A test is classified as flaky if it fails at least 2 times in the last 20 runs without any code change in the application or the test.
+
+Flaky tests must be quarantined within 2 working days of being classified. A quarantined test still runs nightly but does not block the pipeline.
+
+The test owner is responsible for fixing a quarantined test within 10 working days. If it is not fixed by then, the test is deleted.
